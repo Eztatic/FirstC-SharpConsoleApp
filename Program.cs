@@ -1,2 +1,2 @@
-Console.WriteLine("Hello, World!");
- 
+string name = "Jake";
+Console.WriteLine($"Hello, {name}");
